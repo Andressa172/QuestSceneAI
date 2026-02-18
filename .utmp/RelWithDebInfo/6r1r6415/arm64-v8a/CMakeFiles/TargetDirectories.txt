@@ -1,0 +1,5 @@
+C:/Users/Natalia/Downloads/AI BB/AI BB/.utmp/RelWithDebInfo/6r1r6415/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/Natalia/Downloads/AI BB/AI BB/.utmp/RelWithDebInfo/6r1r6415/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/Natalia/Downloads/AI BB/AI BB/.utmp/RelWithDebInfo/6r1r6415/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/Natalia/Downloads/AI BB/AI BB/.utmp/RelWithDebInfo/6r1r6415/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/Natalia/Downloads/AI BB/AI BB/.utmp/RelWithDebInfo/6r1r6415/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
